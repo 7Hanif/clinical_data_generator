@@ -1,0 +1,62 @@
+# Environment variables and secrets (never commit API keys)
+.env
+backend/.env
+frontend/.env
+*.env
+.env.local
+.env.*.local
+
+# Documentation (excluded from push per request)
+*.md
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+venv/
+env/
+ENV/
+.venv
+
+# Node
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.pnpm-debug.log*
+
+# Logs
+*.log
+backend/server.log
+logs/
+
+# Uploads and outputs
+uploads/
+outputs/
+backend/uploads/
+backend/outputs/
+frontend/build/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Cache
+*.cache
+.cache/
+sdtm_cache.json
+sdtm_validation_cache.json
+
+# Generated files
+generated_sdtm_output/
+*.zip
